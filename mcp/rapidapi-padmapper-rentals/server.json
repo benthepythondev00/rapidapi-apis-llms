@@ -1,0 +1,92 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/rapidapi-padmapper-rentals",
+  "title": "PadMapper Rental Listings MCP: US & Canada Rentals",
+  "description": "PadMapper rentals by city: rent range, beds, baths, address, amenities, pets and lead score.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/rapidapi-apis-llms",
+    "source": "github",
+    "subfolder": "mcp/rapidapi-padmapper-rentals"
+  },
+  "websiteUrl": "https://rapidapi.com/benthepythondev0/api/padmapper-rental-scraper",
+  "version": "1.0.1",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.rapidapi.com/",
+      "headers": [
+        {
+          "name": "x-api-host",
+          "value": "padmapper-rental-scraper.p.rapidapi.com",
+          "description": "Fixed RapidAPI host header for the PadMapper Rental Scraper listing. Keep this value.",
+          "isRequired": true
+        },
+        {
+          "name": "x-api-key",
+          "description": "RapidAPI key with an active subscription to the PadMapper Rental Scraper listing (https://rapidapi.com/benthepythondev0/api/padmapper-rental-scraper). Free BASIC plan: 10 requests/month.",
+          "isRequired": true,
+          "isSecret": true,
+          "placeholder": "YOUR_RAPIDAPI_KEY"
+        }
+      ]
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "category": "rental search",
+      "listing": {
+        "slug": "padmapper-rental-scraper",
+        "name": "PadMapper Rental Scraper",
+        "url": "https://rapidapi.com/benthepythondev0/api/padmapper-rental-scraper",
+        "host": "padmapper-rental-scraper.p.rapidapi.com"
+      },
+      "tools": [
+        {
+          "name": "PadMapper_Rental_Scraper",
+          "description": "Returns PadMapper rental listings in any US or Canadian city: rent range, beds and baths, address, neighbourhood, coordinates, property type, amenities, pet policy, availability date, contact phone and a lead score. Up to 20 results per request, as JSON.",
+          "maxRows": 20
+        }
+      ],
+      "auth": {
+        "endpoint": "https://mcp.rapidapi.com/",
+        "headers": [
+          "x-api-host",
+          "x-api-key"
+        ],
+        "keyUrl": "https://rapidapi.com/benthepythondev0/api/padmapper-rental-scraper"
+      },
+      "pricing": [
+        "BASIC: Free for 10 requests/month (hard cap)",
+        "PRO: $19/month for 5,000 requests/month (hard cap)",
+        "ULTRA: $29.99/month for 11,394 requests/month (soft cap, billed per request above quota)",
+        "CUSTOM-RENTAL-BUNDLE: $32.5/month for 11,394 requests/month (soft cap, billed per request above quota)",
+        "MEGA: $99/month for 28,000 requests/month (soft cap, billed per request above quota)"
+      ],
+      "documentationUrl": "https://github.com/benthepythondev00/rapidapi-apis-llms/blob/main/agents.md",
+      "verifiedOn": "2026-12-24",
+      "examplePrompts": [
+        "List 2-bedroom PadMapper rentals in Austin, TX under $2,500 a month.",
+        "Compare rents for pet-friendly apartments in San Francisco from PadMapper.",
+        "Get the phone number and 0-100 lead score for PadMapper rentals in Seattle."
+      ],
+      "sampleResult": {
+        "listing_id": 58575010,
+        "name": "Blueground San Francisco",
+        "address": "149 San Francisco New Montgomery St #1163, San Francisco, CA 94105",
+        "price_min": 2890,
+        "price_max": 11200,
+        "beds_min": 0,
+        "beds_max": 2,
+        "baths_min": 1,
+        "property_type": "Apartment",
+        "pets_allowed": [
+          "Cats",
+          "Dogs"
+        ],
+        "phone": "(415) 964-3025",
+        "lead_score": 46,
+        "url": "https://www.padmapper.com/buildings/1717500/blueground-san-francisco-apartments-at-149-san-francisco-new-montgomery-st-san-francisco-ca-94105"
+      }
+    }
+  }
+}

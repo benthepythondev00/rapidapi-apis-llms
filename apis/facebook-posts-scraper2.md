@@ -1,0 +1,43 @@
+# Facebook Posts Scraper: Post Text, Comment Counts & Reactions
+
+> Facebook posts scraper for public pages and profiles: post text, date, reaction counts by type, the Facebook comments count, shares, video views, pictures, video and link, newest first. Up to 20 posts per request as JSON, no login or cookies.
+
+- **Canonical listing:** https://rapidapi.com/benthepythondev0/api/facebook-posts-scraper2
+- **Provider:** https://rapidapi.com/user/benthepythondev0
+- **Category:** Social
+- **API host:** facebook-posts-scraper2.p.rapidapi.com
+- **Subscriptions:** 182 (includes the provider's own free subscription)
+- **Rating:** 0 / 5 (0 votes)
+- **Created:** 2026-10-05
+- **Index:** [llms.txt](../llms.txt)
+
+## Pricing
+
+| Plan | Price per month | Requests per month | Price per request | Over-quota billing |
+| --- | ---: | ---: | ---: | --- |
+| BASIC | Free | 4 | $0 | hard cap |
+| PRO | $14.99 | 260 | $0.057654 | soft limit, billed per request |
+| ULTRA | $44.99 | 800 | $0.056238 | soft limit, billed per request |
+| MEGA | $129.99 | 2,300 | $0.056517 | soft limit, billed per request |
+
+## Endpoints
+
+| Method | Route | Name |
+| --- | --- | --- |
+| POST | / | Facebook Posts Scraper: Post Text, Comment Counts & Reactions |
+
+## Quick start
+
+Subscribe to a plan on the canonical listing, then send a request with your RapidAPI key:
+
+```bash
+curl -X POST "https://facebook-posts-scraper2.p.rapidapi.com/" \
+  -H "X-RapidAPI-Key: YOUR_RAPIDAPI_KEY" \
+  -H "X-RapidAPI-Host: facebook-posts-scraper2.p.rapidapi.com"
+```
+
+Add the request body or query parameters documented on the canonical listing. The listing page is the source of truth for parameters, response fields and live examples.
+
+## Scope
+
+Markdown twin generated from public RapidAPI hub data on 2026-12-23. Independent index; not affiliated with or endorsed by RapidAPI.

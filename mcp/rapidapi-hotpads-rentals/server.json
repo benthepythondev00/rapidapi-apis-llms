@@ -1,0 +1,89 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/rapidapi-hotpads-rentals",
+  "title": "HotPads Rental Listings MCP: US Apartments & Houses",
+  "description": "HotPads rentals by US city or ZIP: rent, beds, baths, pets, amenities and lead score.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/rapidapi-apis-llms",
+    "source": "github",
+    "subfolder": "mcp/rapidapi-hotpads-rentals"
+  },
+  "websiteUrl": "https://rapidapi.com/benthepythondev0/api/hotpads-rental-scraper",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.rapidapi.com/",
+      "headers": [
+        {
+          "name": "x-api-host",
+          "value": "hotpads-rental-scraper.p.rapidapi.com",
+          "description": "Fixed RapidAPI host header for the Hotpads Rental Scraper listing. Keep this value.",
+          "isRequired": true
+        },
+        {
+          "name": "x-api-key",
+          "description": "RapidAPI key with an active subscription to the Hotpads Rental Scraper listing (https://rapidapi.com/benthepythondev0/api/hotpads-rental-scraper). Free BASIC plan: 10 requests/month.",
+          "isRequired": true,
+          "isSecret": true,
+          "placeholder": "YOUR_RAPIDAPI_KEY"
+        }
+      ]
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "category": "rental search",
+      "listing": {
+        "slug": "hotpads-rental-scraper",
+        "name": "Hotpads Rental Scraper",
+        "url": "https://rapidapi.com/benthepythondev0/api/hotpads-rental-scraper",
+        "host": "hotpads-rental-scraper.p.rapidapi.com"
+      },
+      "tools": [
+        {
+          "name": "Hotpads_Scraper",
+          "description": "Extract rental listings from Hotpads.com. Up to 20 results per request, as JSON.",
+          "maxRows": 20
+        }
+      ],
+      "auth": {
+        "endpoint": "https://mcp.rapidapi.com/",
+        "headers": [
+          "x-api-host",
+          "x-api-key"
+        ],
+        "keyUrl": "https://rapidapi.com/benthepythondev0/api/hotpads-rental-scraper"
+      },
+      "pricing": [
+        "BASIC: Free for 10 requests/month (hard cap)",
+        "PRO: $4.99/month for 1,500 requests/month (soft cap, billed per request above quota)",
+        "ULTRA: $29.99/month for 12,000 requests/month (soft cap, billed per request above quota)",
+        "CUSTOM-RENTAL-BUNDLE: $32.5/month for 12,000 requests/month (soft cap, billed per request above quota)",
+        "MEGA: $99.99/month for 45,449 requests/month (soft cap, billed per request above quota)"
+      ],
+      "documentationUrl": "https://github.com/benthepythondev00/rapidapi-apis-llms/blob/main/agents.md",
+      "verifiedOn": "2026-12-24",
+      "examplePrompts": [
+        "Show 2-bedroom HotPads apartments for rent in Austin, TX under $2,000 a month.",
+        "Find pet-friendly HotPads rentals in 78758 with the move-in date and lead score.",
+        "Compare HotPads rents, sqft and amenities for buildings in San Francisco."
+      ],
+      "sampleResult": {
+        "listing_id": "247c6u5",
+        "name": "The Landing",
+        "address": "1395 22nd St, San Francisco, CA 94107",
+        "price_min": 4984,
+        "price_max": 15000,
+        "beds_min": 1,
+        "beds_max": 3,
+        "baths_min": 1,
+        "sqft_min": 529,
+        "sqft_max": 1501,
+        "property_type": "large",
+        "lead_score": 60,
+        "url": "https://hotpads.com/the-landing-san-francisco-ca-94107-247c6u5/pad"
+      }
+    }
+  }
+}

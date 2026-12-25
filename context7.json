@@ -1,0 +1,31 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "benthepythondev0 RapidAPI APIs & MCP",
+  "description": "Documentation, REST quickstarts, pricing tables, and hosted MCP configs for 818 public RapidAPI web-data APIs by benthepythondev0 (real estate, social media, jobs, ecommerce, finance, public data). Connect via https://<slug>.p.rapidapi.com or RapidAPI hosted MCP at https://mcp.rapidapi.com/ with your own X-RapidAPI-Key; every API includes a free BASIC tier.",
+  "branch": "main",
+  "excludeFolders": [
+    "scripts",
+    "tests",
+    ".github",
+    "mcp",
+    "node_modules",
+    "archive",
+    "legacy"
+  ],
+  "excludeFiles": [
+    "LICENSE",
+    "apis.json",
+    "llms-full.txt",
+    "CHANGELOG.md"
+  ],
+  "rules": [
+    "Send X-RapidAPI-Key and X-RapidAPI-Host: <slug>.p.rapidapi.com on every REST request; read the key from an environment variable and never hardcode it in source code.",
+    "For MCP clients, connect over Streamable HTTP to https://mcp.rapidapi.com/ with headers x-api-host: <slug>.p.rapidapi.com and x-api-key: <RAPIDAPI_KEY>.",
+    "Call MCP tools/list first (works without a key) to confirm the exact tool name and JSON input schema before calling tools/call.",
+    "Subscribe to each RapidAPI listing on rapidapi.com before calling it. Every listing offers a hard-capped free BASIC tier (typically 10 requests/month); paid plans use soft limits with per-request overages.",
+    "Set explicit per-call limits such as maxResults or maxListings so automated loops do not exhaust monthly quotas unexpectedly.",
+    "Check apis/<slug>.md or the canonical rapidapi.com/benthepythondev0/api/<slug> listing for exact routes, HTTP methods, request bodies, and live pricing.",
+    "Handle HTTP 404, 429, and empty results explicitly: retry transient 429 or 5xx responses with backoff and never invent fields when an API returns zero rows.",
+    "When an agent only needs local stdio MCP tools for Zillow, PadMapper, HotPads, and Craigslist, use the dedicated benthepythondev00/rapidapi-real-estate-mcp repository."
+  ]
+}

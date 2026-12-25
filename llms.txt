@@ -1,0 +1,83 @@
+# benthepythondev0 RapidAPI APIs
+
+> Machine-readable index of 816 public RapidAPI APIs by Ben (benthepythondev0): web scrapers and data APIs for social media, jobs, real estate, ecommerce, finance and public data. Every entry links to its canonical rapidapi.com listing and a local Markdown twin.
+
+Canonical provider profile: https://rapidapi.com/user/benthepythondev0
+Generated: 2026-12-23 from the public RapidAPI hub GraphQL index (https://rapidapi.com/gateway/graphql).
+
+## Key facts
+
+- 816 public APIs, 3,983 subscriptions (the count includes the provider's own free subscription), 17 categories and 835 documented endpoints.
+- Every API has a free BASIC tier (816 of 816); 816 also have at least one paid monthly plan. BASIC is hard capped; paid plans are soft limits, so requests over the monthly quota are billed at the plan's per-request rate.
+- RapidAPI does not publish an agent index or Markdown twins: https://rapidapi.com/llms.txt returns HTTP 404 and https://rapidapi.com/user/benthepythondev0.md serves the HTML app shell (checked 2026-12-23). This repository supplies the missing llms.txt, a Markdown twin of the provider profile and a Markdown twin for every public listing.
+- Every API is called at https://<slug>.p.rapidapi.com with the headers X-RapidAPI-Key and X-RapidAPI-Host.
+- Canonical catalog in JSON: GET https://github.com/benthepythondev00/rapidapi-apis-llms/blob/main/apis.json (or raw: https://raw.githubusercontent.com/benthepythondev00/rapidapi-apis-llms/main/apis.json).
+
+## Index files
+
+- [Provider profile (Markdown twin)](profile.md): the RapidAPI provider page as Markdown, with the top APIs, categories and pricing notes.
+- [Pricing index](pricing.md): plan prices and per-request rates for the top 100 APIs by subscriptions.
+- [All APIs, one line each](llms-full.txt): all 816 public APIs with description, pricing, subscriptions and links.
+- [All APIs, structured JSON](apis.json): full catalog with plans, endpoints, links and monthly request quotas for programmatic filtering.
+- [Agent MCP quickstart (agents.md)](agents.md): connect to the RapidAPI-hosted MCP server at https://mcp.rapidapi.com/ for real estate listings (Zillow detail, HotPads, PadMapper, Craigslist, combined US real estate) plus Instagram comments and Meta ads, with copy-paste client configs, example prompts, sample results and Official MCP Registry entry names.
+- [Repository README](README.md): how the index is generated, tested and refreshed.
+
+## Most subscribed APIs
+
+- [SocialBlade Scraper](https://rapidapi.com/benthepythondev0/api/socialblade-scraper): SocialBlade statistics for YouTube, TikTok, Instagram and Twitch creators: audience, views, grade, ranks, profile data and daily history with gains over 7, 30 and 90... [Markdown twin](apis/socialblade-scraper.md). BASIC free: 10 requests/mo; cheapest paid: PRO at $19/mo for 1,700 requests ($11.176 per 1,000 requests); 287 subscriptions.
+- [TikTok Profile Scraper](https://rapidapi.com/benthepythondev0/api/tiktok-profile-scraper2): Single-call TikTok profile API: canonical sec_uid, exact followers, likes, bio link, recent-video engagement rate, and strict 404/502 errors. Up to 5 profiles/call... [Markdown twin](apis/tiktok-profile-scraper2.md). BASIC free: 10 requests/mo; cheapest paid: PRO at $14.99/mo for 2,600 requests ($5.765 per 1,000 requests); 218 subscriptions.
+- [Instagram Profile Scraper](https://rapidapi.com/benthepythondev0/api/instagram-profile-scraper10): Instagram profile API without login: send up to 5 usernames, @handles or profile links per request and get followers, following, full name, bio, the real destinations... [Markdown twin](apis/instagram-profile-scraper10.md). BASIC free: 10 requests/mo; cheapest paid: PRO at $19/mo for 5,000 requests ($3.80 per 1,000 requests); 216 subscriptions.
+- [Deezer API: tracks, artists, albums as flat JSON](https://rapidapi.com/benthepythondev0/api/deezer-scraper1): Search Deezer for tracks, artists or albums by keyword and get structured data: title/name, artist, album, duration, rank/popularity, release date, cover image,... [Markdown twin](apis/deezer-scraper1.md). BASIC free: 10 requests/mo; cheapest paid: PRO at $19/mo for 4,292 requests ($4.427 per 1,000 requests); 187 subscriptions.
+- [Instagram Posts Scraper](https://rapidapi.com/benthepythondev0/api/instagram-posts-scraper): Returns the posts of any public Instagram account, newest first: caption, date, likes, comment count, hashtags, mentions, tagged users, collaborators, location,... [Markdown twin](apis/instagram-posts-scraper.md). BASIC free: 10 requests/mo; cheapest paid: PRO at $19/mo for 120 requests ($158.333 per 1,000 requests); 183 subscriptions.
+- [Facebook Posts Scraper: Post Text, Comment Counts & Reactions](https://rapidapi.com/benthepythondev0/api/facebook-posts-scraper2): Facebook posts scraper for public pages and profiles: post text, date, reaction counts by type, the Facebook comments count, shares, video views, pictures, video and... [Markdown twin](apis/facebook-posts-scraper2.md). BASIC free: 4 requests/mo; cheapest paid: PRO at $14.99/mo for 260 requests ($57.654 per 1,000 requests); 182 subscriptions.
+- [Instagram Post Scraper: Comments Count, Likes & Captions](https://rapidapi.com/benthepythondev0/api/instagram-post-scraper3): Instagram comments count and post details by URL, without login: likes, caption, author, hashtags, tagged users, location, audio, carousel slides and video links. Up... [Markdown twin](apis/instagram-post-scraper3.md). BASIC free: 10 requests/mo; cheapest paid: PRO at $25/mo for 1,429 requests ($17.495 per 1,000 requests); 182 subscriptions.
+- [Job Search API: Indeed, LinkedIn, Reed, Seek and ATS Boards](https://rapidapi.com/benthepythondev0/api/job-search-api-indeed-linkedin-reed-seek-and-ats-boards): Job postings from Indeed, LinkedIn, Reed, Seek, Wellfound, Welcome to the Jungle and the career pages of companies on Greenhouse, Workday and other applicant tracking... [Markdown twin](apis/job-search-api-indeed-linkedin-reed-seek-and-ats-boards.md). BASIC free: 10 requests/mo; cheapest paid: PRO at $19/mo for 400 requests ($47.50 per 1,000 requests); 131 subscriptions.
+- [Threads Profile Scraper](https://rapidapi.com/benthepythondev0/api/threads-profile-scraper): Threads follower count, bio, bio links, verified badge, private flag, last post date and average likes and replies of recent posts for a list of usernames. Up to 5... [Markdown twin](apis/threads-profile-scraper.md). BASIC free: 10 requests/mo; cheapest paid: PRO at $19/mo for 2,226 requests ($8.535 per 1,000 requests); 129 subscriptions.
+- [LinkedIn Profile Scraper](https://rapidapi.com/benthepythondev0/api/linkedin-profile-scraper11): Scrape public LinkedIn profiles without login, cookies or API key: name, headline, location, followers, connections, current company, jobs with dates, education,... [Markdown twin](apis/linkedin-profile-scraper11.md). BASIC free: 10 requests/mo; cheapest paid: PRO at $14.99/mo for 3,380 requests ($4.435 per 1,000 requests); 128 subscriptions.
+- [YouTube Channel Videos Scraper](https://rapidapi.com/benthepythondev0/api/youtube-channel-videos-scraper): YouTube Channel Videos Scraper API: get the videos, Shorts and live streams of any YouTube channel from its link, @handle or channel ID as JSON, with no Google API... [Markdown twin](apis/youtube-channel-videos-scraper.md). BASIC free: 10 requests/mo; cheapest paid: PRO at $19/mo for 5,900 requests ($3.22 per 1,000 requests); 115 subscriptions.
+- [YouTube Search Results Scraper](https://rapidapi.com/benthepythondev0/api/youtube-search-results-scraper): Search YouTube by keyword without an API key and export the results: title, link, exact views, age, length, channel, verified badge and rank. Up to 20 results per... [Markdown twin](apis/youtube-search-results-scraper.md). BASIC free: 10 requests/mo; cheapest paid: PRO at $19/mo for 4,000 requests ($4.75 per 1,000 requests); 115 subscriptions.
+- [YouTube Channel Videos & Playlist Scraper](https://rapidapi.com/benthepythondev0/api/youtube-playlist-scraper): YouTube channel videos and playlist videos without an API key: send a playlist link, a video link with list= or a playlist id (PL… or a channel's UU… uploads... [Markdown twin](apis/youtube-playlist-scraper.md). BASIC free: 10 requests/mo; cheapest paid: PRO at $19/mo for 3,900 requests ($4.872 per 1,000 requests); 113 subscriptions.
+- [YouTube Video Metadata Scraper](https://rapidapi.com/benthepythondev0/api/youtube-video-metadata-scraper): Returns the details of YouTube videos by link: title, exact view count, likes, comment count, upload date, full description, thumbnail and the channel with its... [Markdown twin](apis/youtube-video-metadata-scraper.md). BASIC free: 10 requests/mo; cheapest paid: PRO at $9.99/mo for 1,950 requests ($5.123 per 1,000 requests); 112 subscriptions.
+- [YouTube Shorts Scraper](https://rapidapi.com/benthepythondev0/api/youtube-shorts-scraper2): YouTube Shorts API by channel: send up to 20 channel links, @handles or channel ids and get JSON rows with each Short's title, URL, thumbnail, view count, channel... [Markdown twin](apis/youtube-shorts-scraper2.md). BASIC free: 10 requests/mo; cheapest paid: PRO at $19/mo for 475 requests ($40.00 per 1,000 requests); 111 subscriptions.
+- [TikTok Scraper](https://rapidapi.com/benthepythondev0/api/tiktok-scraper44): TikTok profile scraper & video API without login: extract public TikTok profile bio, exact followers, videos, photo posts, views, likes, comments, and transcripts as... [Markdown twin](apis/tiktok-scraper44.md). BASIC free: 10 requests/mo; cheapest paid: PRO at $19/mo for 5,000 requests ($3.80 per 1,000 requests); 110 subscriptions.
+- [TikTok Profile Videos Scraper](https://rapidapi.com/benthepythondev0/api/tiktok-profile-videos-scraper): The newest videos of any public TikTok profile without login: caption, date, views, likes, comments, shares, saves, hashtags, music, duration and links. Up to 20... [Markdown twin](apis/tiktok-profile-videos-scraper.md). BASIC free: 10 requests/mo; cheapest paid: PRO at $19/mo for 5,000 requests ($3.80 per 1,000 requests); 108 subscriptions.
+- [Github Events Public Scraper](https://rapidapi.com/benthepythondev0/api/github-events-public-scraper): Collect GitHub public events records and export id, repo id, actor id, name, url, actor url as structured JSON, CSV or Excel data. Up to 20 results per request, as JSON. [Markdown twin](apis/github-events-public-scraper.md). BASIC free: 10 requests/mo; cheapest paid: PRO at $19/mo for 1,600 requests ($11.875 per 1,000 requests); 103 subscriptions.
+- [X (Twitter) Post Scraper](https://rapidapi.com/benthepythondev0/api/x-twitter-post-scraper): X (Twitter) post scraper API without login, cookies or X API key: send up to 20 post links or post ids per request and get JSON rows with full text, exact date,... [Markdown twin](apis/x-twitter-post-scraper.md). BASIC free: 10 requests/mo; cheapest paid: PRO at $19/mo for 570 requests ($33.333 per 1,000 requests); 102 subscriptions.
+- [X (Twitter) Profile Scraper: Followers, Bio & Latest Posts](https://rapidapi.com/benthepythondev0/api/x-twitter-profile-scraper): X (Twitter) profile scraper API that turns X handles or profile links into JSON rows: name, bio, location, website, exact followers and following counts,... [Markdown twin](apis/x-twitter-profile-scraper.md). BASIC free: 10 requests/mo; cheapest paid: PRO at $9.99/mo for 1,950 requests ($5.123 per 1,000 requests); 102 subscriptions.
+
+## Categories
+
+- Tools: 330 APIs
+- Business: 213 APIs
+- Social: 71 APIs
+- Data: 57 APIs
+- Jobs: 43 APIs
+- eCommerce: 39 APIs
+- Travel: 18 APIs
+- Artificial Intelligence/Machine Learning: 10 APIs
+- Advertising: 9 APIs
+- News, Media: 7 APIs
+- Search: 7 APIs
+- Finance: 3 APIs
+- Transportation: 3 APIs
+- Video, Images: 3 APIs
+- Cybersecurity: 1 APIs
+- Mapping: 1 APIs
+- Weather: 1 APIs
+
+## How to call an API
+
+1. Open the API's canonical rapidapi.com listing and subscribe to a plan (BASIC is free).
+2. Copy your RapidAPI key from the listing page or your RapidAPI developer dashboard.
+3. Send the request to `https://<api_host>/<route>` with the headers `X-RapidAPI-Key: <key>` and `X-RapidAPI-Host: <api_host>`. Each Markdown twin has the endpoint route and a copy-paste cURL example.
+4. Read the canonical listing for the request body, query parameters, response schema and live examples.
+
+## Use the APIs as MCP tools
+
+RapidAPI exposes every public listing as an MCP tool through its hosted server at `https://mcp.rapidapi.com/` (Streamable HTTP). Send two headers: `x-api-host: <api_host>` and `x-api-key: <RAPIDAPI_KEY>`. `tools/list` works without a key and returns each tool's JSON schema; `tools/call` needs a RapidAPI key subscribed to the listing (BASIC is free, 10 requests a month).
+
+Entries in the Official MCP Registry: real estate listings `io.github.benthepythondev00/rapidapi-zillow-property-details`, `io.github.benthepythondev00/rapidapi-padmapper-rentals`, `io.github.benthepythondev00/rapidapi-hotpads-rentals`, `io.github.benthepythondev00/rapidapi-craigslist-real-estate`, `io.github.benthepythondev00/rapidapi-us-real-estate`, plus `io.github.benthepythondev00/rapidapi-instagram-comments` and `io.github.benthepythondev00/rapidapi-meta-ad-library`. Install snippets, config snippets, example prompts, sample results, tool names and pricing are in [agents.md](agents.md).
+
+## Scope
+
+Independent index generated from public RapidAPI hub data. Not affiliated with or endorsed by RapidAPI. Prices and subscription counts are a snapshot; read each canonical listing for live values.

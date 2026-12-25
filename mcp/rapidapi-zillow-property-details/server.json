@@ -1,0 +1,88 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/rapidapi-zillow-property-details",
+  "title": "Zillow Property Details MCP: Price, Zestimate & Comps",
+  "description": "Zillow home records by URL, ZPID or address: price, Zestimate, rent, history, schools.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/rapidapi-apis-llms",
+    "source": "github",
+    "subfolder": "mcp/rapidapi-zillow-property-details"
+  },
+  "websiteUrl": "https://rapidapi.com/benthepythondev0/api/zillow-detail-scraper1",
+  "version": "1.0.1",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.rapidapi.com/",
+      "headers": [
+        {
+          "name": "x-api-host",
+          "value": "zillow-detail-scraper1.p.rapidapi.com",
+          "description": "Fixed RapidAPI host header for the Zillow Detail Scraper listing. Keep this value.",
+          "isRequired": true
+        },
+        {
+          "name": "x-api-key",
+          "description": "RapidAPI key with an active subscription to the Zillow Detail Scraper listing (https://rapidapi.com/benthepythondev0/api/zillow-detail-scraper1). Free BASIC plan: 10 requests/month.",
+          "isRequired": true,
+          "isSecret": true,
+          "placeholder": "YOUR_RAPIDAPI_KEY"
+        }
+      ]
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "category": "property detail",
+      "listing": {
+        "slug": "zillow-detail-scraper1",
+        "name": "Zillow Detail Scraper",
+        "url": "https://rapidapi.com/benthepythondev0/api/zillow-detail-scraper1",
+        "host": "zillow-detail-scraper1.p.rapidapi.com"
+      },
+      "tools": [
+        {
+          "name": "Zillow_Detail_Scraper",
+          "description": "Zillow property details API by URL, ZPID or US address: price, Zestimate, rent Zestimate, gross rental yield, stale flags, price and tax history, listing agent phone, schools, climate risk, comps, Walk Score and photos. Up to 20 homes per request.",
+          "maxRows": 20
+        }
+      ],
+      "auth": {
+        "endpoint": "https://mcp.rapidapi.com/",
+        "headers": [
+          "x-api-host",
+          "x-api-key"
+        ],
+        "keyUrl": "https://rapidapi.com/benthepythondev0/api/zillow-detail-scraper1"
+      },
+      "pricing": [
+        "BASIC: Free for 10 requests/month (hard cap)",
+        "PRO: $4.99/month for 359 requests/month (soft cap, billed per request above quota)",
+        "ULTRA: $29.99/month for 2,162 requests/month (soft cap, billed per request above quota)",
+        "CUSTOM-RENTAL-BUNDLE: $32.5/month for 2,883 requests/month (soft cap, billed per request above quota)",
+        "MEGA: $99.99/month for 7,210 requests/month (soft cap, billed per request above quota)"
+      ],
+      "documentationUrl": "https://github.com/benthepythondev00/rapidapi-apis-llms/blob/main/agents.md",
+      "verifiedOn": "2026-12-24",
+      "examplePrompts": [
+        "Get Zillow price, Zestimate and rent Zestimate for 7706 Cloudberry Cir, Austin, TX 78745.",
+        "Compare the Zillow property details and price history of two Zillow URLs.",
+        "Find the gross rental yield and stale-listing flags for these ZPID links."
+      ],
+      "sampleResult": {
+        "zpid": "29503576",
+        "homeStatus": "FOR_SALE",
+        "address": "7706 Cloudberry Cir, Austin, TX 78745",
+        "price": 375000,
+        "zestimate": 369700,
+        "rentZestimate": 2188,
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "livingArea": 1090,
+        "yearBuilt": 1980,
+        "daysOnZillow": 13,
+        "url": "https://www.zillow.com/homedetails/7706-Cloudberry-Cir-Austin-TX-78745/29503576_zpid/"
+      }
+    }
+  }
+}

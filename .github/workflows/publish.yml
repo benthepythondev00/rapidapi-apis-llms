@@ -1,0 +1,49 @@
+name: Publish RapidAPI MCP Registry entries
+
+on:
+  workflow_dispatch:
+    inputs:
+      entry:
+        description: Folder under mcp/ to publish (empty = all)
+        required: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install mcp-publisher
+        run: |
+          curl -sSL https://github.com/modelcontextprotocol/registry/releases/download/v1.8.1/mcp-publisher_linux_amd64.tar.gz | tar xz mcp-publisher
+          ./mcp-publisher --version
+      - name: Sign in with this repository's identity
+        run: ./mcp-publisher login github-oidc
+      - name: Validate and publish entries
+        env:
+          INPUT_ENTRY: ${{ inputs.entry }}
+        run: |
+          set -euo pipefail
+          if [ -n "$INPUT_ENTRY" ]; then
+            entries="mcp/$INPUT_ENTRY/server.json"
+          else
+            entries=$(ls mcp/*/server.json)
+          fi
+          for entry in $entries; do
+            if [ ! -f "$entry" ]; then
+              echo "missing $entry"
+              exit 1
+            fi
+            name=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["name"])' "$entry")
+            version=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["version"])' "$entry")
+            encoded=$(python3 -c 'import sys,urllib.parse; print(urllib.parse.quote(sys.argv[1], safe=""))' "$name")
+            status=$(curl -s -o /dev/null -w "%{http_code}" "https://registry.modelcontextprotocol.io/v0.1/servers/$encoded/versions/$version" || true)
+            if [ "$status" = "200" ]; then
+              echo "already published: $name@$version"
+              continue
+            fi
+            echo "Publishing $entry ($name@$version)"
+            (cd "$(dirname "$entry")" && "$GITHUB_WORKSPACE/mcp-publisher" validate server.json && "$GITHUB_WORKSPACE/mcp-publisher" publish)
+          done

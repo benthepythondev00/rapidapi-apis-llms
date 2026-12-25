@@ -1,0 +1,68 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/rapidapi-instagram-comments",
+  "title": "Instagram Comments Scraper MCP: Post & Reel Comments",
+  "description": "Instagram post and reel comments: text, author, likes, time, verified badge and post link.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/rapidapi-apis-llms",
+    "source": "github",
+    "subfolder": "mcp/rapidapi-instagram-comments"
+  },
+  "websiteUrl": "https://rapidapi.com/benthepythondev0/api/instagram-comments-scraper1",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.rapidapi.com/",
+      "headers": [
+        {
+          "name": "x-api-host",
+          "value": "instagram-comments-scraper1.p.rapidapi.com",
+          "description": "Fixed RapidAPI host header for the Instagram Comments Scraper listing. Keep this value.",
+          "isRequired": true
+        },
+        {
+          "name": "x-api-key",
+          "description": "RapidAPI key with an active subscription to the Instagram Comments Scraper listing (https://rapidapi.com/benthepythondev0/api/instagram-comments-scraper1). Free BASIC plan: 10 requests/month.",
+          "isRequired": true,
+          "isSecret": true,
+          "placeholder": "YOUR_RAPIDAPI_KEY"
+        }
+      ]
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "category": "comments",
+      "listing": {
+        "slug": "instagram-comments-scraper1",
+        "name": "Instagram Comments Scraper",
+        "url": "https://rapidapi.com/benthepythondev0/api/instagram-comments-scraper1",
+        "host": "instagram-comments-scraper1.p.rapidapi.com"
+      },
+      "tools": [
+        {
+          "name": "Instagram_Comments_Scraper",
+          "description": "Scrape Instagram comments from posts and reels without login: comment text, author, time, likes, verified badge and the post link. Up to 20 comments per request. PRO is $4.99 for 1,305 requests; a request that finds nothing returns one no_results row.",
+          "maxRows": 20
+        }
+      ],
+      "auth": {
+        "endpoint": "https://mcp.rapidapi.com/",
+        "headers": [
+          "x-api-host",
+          "x-api-key"
+        ],
+        "keyUrl": "https://rapidapi.com/benthepythondev0/api/instagram-comments-scraper1"
+      },
+      "pricing": [
+        "BASIC: Free for 10 requests/month (hard cap)",
+        "PRO: $4.99/month for 1,305 requests/month (soft cap, billed per request above quota)",
+        "ULTRA: $29.99/month for 12,000 requests/month (soft cap, billed per request above quota)",
+        "MEGA: $99.99/month for 50,000 requests/month (soft cap, billed per request above quota)"
+      ],
+      "documentationUrl": "https://github.com/benthepythondev00/rapidapi-apis-llms/blob/main/agents.md",
+      "verifiedOn": "2026-12-22"
+    }
+  }
+}

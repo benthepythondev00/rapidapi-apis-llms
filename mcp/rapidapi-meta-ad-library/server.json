@@ -1,0 +1,68 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/rapidapi-meta-ad-library",
+  "title": "Meta Ad Library Scraper MCP: Facebook & Instagram Ads",
+  "description": "Search public Facebook and Instagram ads by keyword or Page ID: copy, CTA, run dates, media.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/rapidapi-apis-llms",
+    "source": "github",
+    "subfolder": "mcp/rapidapi-meta-ad-library"
+  },
+  "websiteUrl": "https://rapidapi.com/benthepythondev0/api/meta-ad-library-scraper",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.rapidapi.com/",
+      "headers": [
+        {
+          "name": "x-api-host",
+          "value": "meta-ad-library-scraper.p.rapidapi.com",
+          "description": "Fixed RapidAPI host header for the Meta Ad Library Scraper: Facebook & Instagram Ads listing. Keep this value.",
+          "isRequired": true
+        },
+        {
+          "name": "x-api-key",
+          "description": "RapidAPI key with an active subscription to the Meta Ad Library Scraper: Facebook & Instagram Ads listing (https://rapidapi.com/benthepythondev0/api/meta-ad-library-scraper). Free BASIC plan: 10 requests/month.",
+          "isRequired": true,
+          "isSecret": true,
+          "placeholder": "YOUR_RAPIDAPI_KEY"
+        }
+      ]
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "category": "ad search",
+      "listing": {
+        "slug": "meta-ad-library-scraper",
+        "name": "Meta Ad Library Scraper: Facebook & Instagram Ads",
+        "url": "https://rapidapi.com/benthepythondev0/api/meta-ad-library-scraper",
+        "host": "meta-ad-library-scraper.p.rapidapi.com"
+      },
+      "tools": [
+        {
+          "name": "Meta_Ad_Library_Scraper_Facebook__Instagram_Ads",
+          "description": "Search public Facebook and Instagram ads in Meta Ad Library by keyword or exact advertiser Page ID. Returns ad copy, headline, CTA, landing URL, platforms, run dates, media URLs and a stable ad ID as JSON, up to 20 ads per request. No Facebook login or cookies needed.",
+          "maxRows": 20
+        }
+      ],
+      "auth": {
+        "endpoint": "https://mcp.rapidapi.com/",
+        "headers": [
+          "x-api-host",
+          "x-api-key"
+        ],
+        "keyUrl": "https://rapidapi.com/benthepythondev0/api/meta-ad-library-scraper"
+      },
+      "pricing": [
+        "BASIC: Free for 10 requests/month (hard cap)",
+        "PRO: $14.99/month for 1,500 requests/month (soft cap, billed per request above quota)",
+        "ULTRA: $49.99/month for 5,000 requests/month (soft cap, billed per request above quota)",
+        "MEGA: $149.99/month for 15,000 requests/month (soft cap, billed per request above quota)"
+      ],
+      "documentationUrl": "https://github.com/benthepythondev00/rapidapi-apis-llms/blob/main/agents.md",
+      "verifiedOn": "2026-12-22"
+    }
+  }
+}

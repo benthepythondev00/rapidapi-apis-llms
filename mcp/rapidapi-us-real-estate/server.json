@@ -1,0 +1,118 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/rapidapi-us-real-estate",
+  "title": "US Real Estate MCP: Realtor.com, Zillow & Rentals",
+  "description": "Realtor.com and Zillow homes, property records and US rentals by city or ZIP.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/rapidapi-apis-llms",
+    "source": "github",
+    "subfolder": "mcp/rapidapi-us-real-estate"
+  },
+  "websiteUrl": "https://rapidapi.com/benthepythondev0/api/us-real-estate-api-realtor-com-zillow-rentals",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.rapidapi.com/",
+      "headers": [
+        {
+          "name": "x-api-host",
+          "value": "us-real-estate-api-realtor-com-zillow-rentals.p.rapidapi.com",
+          "description": "Fixed RapidAPI host header for the US Real Estate API: Realtor.com, Zillow, Rentals listing. Keep this value.",
+          "isRequired": true
+        },
+        {
+          "name": "x-api-key",
+          "description": "RapidAPI key with an active subscription to the US Real Estate API: Realtor.com, Zillow, Rentals listing (https://rapidapi.com/benthepythondev0/api/us-real-estate-api-realtor-com-zillow-rentals). Free BASIC plan: 10 requests/month.",
+          "isRequired": true,
+          "isSecret": true,
+          "placeholder": "YOUR_RAPIDAPI_KEY"
+        }
+      ]
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "category": "real estate search",
+      "listing": {
+        "slug": "us-real-estate-api-realtor-com-zillow-rentals",
+        "name": "US Real Estate API: Realtor.com, Zillow, Rentals",
+        "url": "https://rapidapi.com/benthepythondev0/api/us-real-estate-api-realtor-com-zillow-rentals",
+        "host": "us-real-estate-api-realtor-com-zillow-rentals.p.rapidapi.com"
+      },
+      "tools": [
+        {
+          "name": "Realtorcom",
+          "description": "Realtor.com homes for sale, for rent, sold and pending by city, ZIP, county or address: price, beds, baths, sqft, address, coordinates, photos, listing agent and office with phone and email, estimate. Optional full records with price history, tax history and schools. As JSON, no login.",
+          "maxRows": 20
+        },
+        {
+          "name": "Zillow_Property_Details",
+          "description": "Zillow property details API by URL, ZPID or US address: price, Zestimate, rent Zestimate, gross rental yield, stale flags, price and tax history, listing agent phone, schools, climate risk, comps, Walk Score and photos. Up to 4 homes per request.",
+          "maxRows": 4
+        },
+        {
+          "name": "Zillow_Search",
+          "description": "Zillow homes for sale and recently sold homes by city, ZIP code or search link: price, address, beds, baths, living area, home type, days on Zillow, broker and coordinates. Optional full details with agent phone, price history and schools. As JSON, no login.",
+          "maxRows": 20
+        },
+        {
+          "name": "Zillow_Rentals",
+          "description": "Zillow API alternative: export apartment and house rentals for any US city or ZIP with rent range, floor plans, available units, leasing phone, move-in specials and pet policy. Filters for rent, beds, baths and property type. Up to 20 results per request, as JSON.",
+          "maxRows": 20
+        },
+        {
+          "name": "HotPads_Rentals",
+          "description": "Hotpads rental scraper API for US cities and ZIPs: up to 20 JSON rows per POST with rent range, beds, baths, sqft, address, coordinates, listed_at and a 0-100 lead score. Filters for price, beds, property type, pets and sortBy; includeDetails adds pet policy, schools and move-in dates. No login.",
+          "maxRows": 20
+        },
+        {
+          "name": "PadMapper_Rentals",
+          "description": "PadMapper API alternative and rent change monitor for US and Canadian cities. Up to 20 results per request, as JSON.",
+          "maxRows": 20
+        },
+        {
+          "name": "Apartmentscom_Rentals",
+          "description": "Apartments.com rentals API: US apartment rents, unit-level floor plans, open units, move-in specials, fees, pet policy and leasing phone as JSON. Up to 20 properties per request; hard-capped $0 BASIC tier (50 req/mo, no overages).",
+          "maxRows": 20
+        }
+      ],
+      "auth": {
+        "endpoint": "https://mcp.rapidapi.com/",
+        "headers": [
+          "x-api-host",
+          "x-api-key"
+        ],
+        "keyUrl": "https://rapidapi.com/benthepythondev0/api/us-real-estate-api-realtor-com-zillow-rentals"
+      },
+      "pricing": [
+        "BASIC: Free for 10 requests/month (hard cap)",
+        "PRO: $49/month for 13,900 requests/month (hard cap)",
+        "ULTRA: $99/month for 28,200 requests/month (soft cap, billed per request above quota)",
+        "MEGA: $249/month for 70,900 requests/month (soft cap, billed per request above quota)"
+      ],
+      "documentationUrl": "https://github.com/benthepythondev00/rapidapi-apis-llms/blob/main/agents.md",
+      "verifiedOn": "2026-12-24",
+      "examplePrompts": [
+        "Find 3-bedroom homes for sale on Realtor.com in Austin, TX under $450,000.",
+        "Show Zillow rentals in 78704 with rent range, beds, baths and move-in specials.",
+        "Get Zillow property details and rent Zestimate for 7706 Cloudberry Cir, Austin, TX 78745."
+      ],
+      "sampleResult": {
+        "propertyId": "7605755455",
+        "listingId": "3004123870",
+        "status": "for_sale",
+        "listPrice": 150000,
+        "beds": 3,
+        "baths": 3,
+        "sqft": 2351,
+        "yearBuilt": 2002,
+        "address": "13324 Thome Valley Dr, Del Valle, TX 78617",
+        "city": "Del Valle",
+        "state": "TX",
+        "zipCode": "78617",
+        "url": "https://www.realtor.com/realestateandhomes-detail/13324-Thome-Valley-Dr_Del-Valle_TX_78617_M76057-55455"
+      }
+    }
+  }
+}

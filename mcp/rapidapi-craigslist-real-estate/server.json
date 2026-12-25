@@ -1,0 +1,88 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/rapidapi-craigslist-real-estate",
+  "title": "Craigslist Real Estate MCP: FSBO Homes & Rental Posts",
+  "description": "Craigslist FSBO homes and rentals by city: price, beds, sqft, scam flag, lead score.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/rapidapi-apis-llms",
+    "source": "github",
+    "subfolder": "mcp/rapidapi-craigslist-real-estate"
+  },
+  "websiteUrl": "https://rapidapi.com/benthepythondev0/api/craigslist-real-estate-scraper",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.rapidapi.com/",
+      "headers": [
+        {
+          "name": "x-api-host",
+          "value": "craigslist-real-estate-scraper.p.rapidapi.com",
+          "description": "Fixed RapidAPI host header for the Craigslist Real Estate Scraper listing. Keep this value.",
+          "isRequired": true
+        },
+        {
+          "name": "x-api-key",
+          "description": "RapidAPI key with an active subscription to the Craigslist Real Estate Scraper listing (https://rapidapi.com/benthepythondev0/api/craigslist-real-estate-scraper). Free BASIC plan: 10 requests/month.",
+          "isRequired": true,
+          "isSecret": true,
+          "placeholder": "YOUR_RAPIDAPI_KEY"
+        }
+      ]
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "category": "real estate listings",
+      "listing": {
+        "slug": "craigslist-real-estate-scraper",
+        "name": "Craigslist Real Estate Scraper",
+        "url": "https://rapidapi.com/benthepythondev0/api/craigslist-real-estate-scraper",
+        "host": "craigslist-real-estate-scraper.p.rapidapi.com"
+      },
+      "tools": [
+        {
+          "name": "Craigslist_Real_Estate_Scraper",
+          "description": "Craigslist FSBO homes and rentals in any city as JSON, with neighborhood rent/price-vs-median benchmarks (neighborhood, medianGroup, medianGroupPrice, medianSampleSize, priceVsMedianPct, possibleScam), by-owner flag, 0-100 lead score, price, beds, baths, size, coordinates, photos, posting text, and poster phones/emails. Up to 10 results per request, as JSON. Structured fields and filters that Craigslist's 100-item RSS feed does not provide.",
+          "maxRows": 10
+        }
+      ],
+      "auth": {
+        "endpoint": "https://mcp.rapidapi.com/",
+        "headers": [
+          "x-api-host",
+          "x-api-key"
+        ],
+        "keyUrl": "https://rapidapi.com/benthepythondev0/api/craigslist-real-estate-scraper"
+      },
+      "pricing": [
+        "BASIC: Free for 10 requests/month (hard cap)",
+        "PRO: $24.99/month for 124 requests/month (soft cap, billed per request above quota)",
+        "CUSTOM-RENTAL-BUNDLE: $32.49/month for 374 requests/month (soft cap, billed per request above quota)",
+        "ULTRA: $49/month for 9,400 requests/month (soft cap, billed per request above quota)",
+        "MEGA: $99/month for 19,100 requests/month (soft cap, billed per request above quota)"
+      ],
+      "documentationUrl": "https://github.com/benthepythondev00/rapidapi-apis-llms/blob/main/agents.md",
+      "verifiedOn": "2026-12-24",
+      "examplePrompts": [
+        "List Craigslist apartments for rent in sfbay under $2,000 with the price-vs-median percent.",
+        "Find FSBO homes for sale on Craigslist in Austin with owner contact details.",
+        "Flag Craigslist rental posts that are 50% or more below their neighborhood median."
+      ],
+      "sampleResult": {
+        "post_id": "8021035797",
+        "title": "TMLP 16-mo. | Wood-Style Plank Flooring, Swimming Pool",
+        "price": 4011,
+        "bedrooms": 1,
+        "bathrooms": 1,
+        "sqft": 675,
+        "neighborhood": "200 infinity Way near Degree Lane and Infinity Way",
+        "priceVsMedianPct": null,
+        "possibleScam": false,
+        "by_owner": false,
+        "lead_score": 58,
+        "url": "https://www.craigslist.org/view/d/mountain-view-tmlp-16-mo-wood-style/sit365ERBpDkgrB3qHEfjS"
+      }
+    }
+  }
+}
